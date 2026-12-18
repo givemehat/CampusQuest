@@ -184,3 +184,7 @@ All third-party visual, map, font, and audio assets used in **CampusQuest: Jhalw
 | Level Up SFX | Audio / SFX | Utkarsh Kumar (@UtkarshCodecom) — Self-generated via a custom Python synth script, written with Claude's help; fanfare with bass line | MIT | `assets/audio/UtkarshCodecom/level-up.wav` |
 | Canteen Bell SFX | Audio / SFX | Utkarsh Kumar (@UtkarshCodecom) — Self-generated via a custom Python synth script, written with Claude's help; double ring for a ready order | MIT | `assets/audio/UtkarshCodecom/canteen-bell.wav` |
 | Robot Chirp SFX | Audio / SFX | Utkarsh Kumar (@UtkarshCodecom) — Self-generated via a custom Python synth script, written with Claude's help; four-part robot NPC chatter | MIT | `assets/audio/UtkarshCodecom/robot-chirp.wav` |
+| Explorer Avatar Sprite | Sprite | Rajnish Singh (@givemehat) — Original 16×16 pixel art generated with Python Pillow | MIT | `assets/sprites/avatars/explorer.png` |
+| Coder Avatar Sprite | Sprite | Rajnish Singh (@givemehat) — Original 16×16 pixel art generated with Python Pillow | MIT | `assets/sprites/avatars/coder.png` |
+| Scholar Avatar Sprite | Sprite | Rajnish Singh (@givemehat) — Original 16×16 pixel art generated with Python Pillow | MIT | `assets/sprites/avatars/scholar.png` |
+| Night Owl Avatar Sprite | Sprite | Rajnish Singh (@givemehat) — Original 16×16 pixel art generated with Python Pillow | MIT | `assets/sprites/avatars/night-owl.png` |
